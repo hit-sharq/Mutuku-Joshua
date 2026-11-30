@@ -57,7 +57,7 @@ export default function Navbar() {
             </li>
           ) : (
             <li>
-              <SignInButton mode="modal">SIGN IN</SignInButton>
+              <SignInButton mode="modal" className={styles.signInBtn}>SIGN IN</SignInButton>
             </li>
           )}
         </ul>

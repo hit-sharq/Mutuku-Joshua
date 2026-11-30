@@ -57,7 +57,7 @@ export default function Navbar() {
             </li>
           ) : (
             <li>
-              <SignInButton mode="modal" />
+              <SignInButton mode="modal">SIGN IN</SignInButton>
             </li>
           )}
         </ul>

@@ -3,7 +3,6 @@ import type { Metadata, Viewport } from "next"
 import { ClerkProvider } from "@clerk/nextjs"
 import { Inter } from "next/font/google"
 import "./globals.css"
-import DbKeepAlive from "@/components/DbKeepAlive"
 import FloatingContact from "@/components/FloatingContact"
 import NoiseOverlay from "@/components/NoiseOverlay"
 import CookieConsent from "@/components/CookieConsent"
@@ -128,7 +127,6 @@ export default function RootLayout({
           <CookieConsent />
           <BackToTop />
         </ClerkProvider>
-        <DbKeepAlive />
       </body>
     </html>
   )

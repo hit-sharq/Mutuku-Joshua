@@ -67,7 +67,7 @@ export const profilePageSchema = {
   name: `${SITE_NAME} — ${PERSON.jobTitle}`,
   isPartOf: { "@id": websiteId },
   mainEntity: { "@id": personId },
-  dateCreated: "2024-01-01",
+  dateCreated: "2024-01-01T00:00:00Z",
   inLanguage: "en",
 }
 
